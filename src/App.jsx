@@ -74,7 +74,7 @@ const App = () => {
 
   return (
     <div className="flex flex-col items-center bg-gradient-to-br from-cyan-300 to-white">
-      <h1 className="p-10 text-center text-5xl bg-cyan-400 my-4 rounded-full">Task Managers</h1>
+      <h1 className="p-10 text-center text-5xl bg-cyan-400 my-4 rounded-full">Sureshkumar</h1>
       <TaskForm addTask={addTask} />
       <TaskCategories
         workTasks={workTasks}
